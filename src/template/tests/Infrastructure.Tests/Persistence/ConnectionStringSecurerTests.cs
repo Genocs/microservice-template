@@ -1,4 +1,4 @@
-﻿using Genocs.Microservice.Template.Application.Common.Persistence;
+﻿using Genocs.Common.Persistence;
 using Xunit;
 
 namespace Genocs.Microservice.Template.Infrastructure.Tests.Persistence;

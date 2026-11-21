@@ -1,5 +1,4 @@
 ﻿using Genocs.Common.Dependency;
-using Genocs.Common.Interfaces;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace Genocs.Microservice.Template.Infrastructure.Common;
@@ -9,7 +8,7 @@ internal static class Startup
     internal static IServiceCollection AddServices(this IServiceCollection services) =>
         services
             .AddServices(typeof(ITransientDependency), ServiceLifetime.Transient)
-            .AddServices(typeof(IScopedService), ServiceLifetime.Scoped);
+            .AddServices(typeof(IScopedDependency), ServiceLifetime.Scoped);
 
     internal static IServiceCollection AddServices(this IServiceCollection services, Type interfaceType, ServiceLifetime lifetime)
     {

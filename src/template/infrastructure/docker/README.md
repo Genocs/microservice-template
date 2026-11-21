@@ -32,20 +32,20 @@ Genocs Microservice .NET WebAPI Template includes 3 Docker-Compose Files!
 
 1) WebAPI + PostgreSQL (default)
 ```bash
-docker-compose -f docker-compose.postgresql.yml up -d
-docker-compose -f docker-compose.postgresql.yml down
+docker-compose -f docker-compose-infrastructure.postgresql.yml up -d
+docker-compose -f docker-compose-infrastructure.postgresql.yml down
 ```
 
 2) WebAPI + MSSQL
 ```bash
-docker-compose -f docker-compose.mssql.yml up -d
-docker-compose -f docker-compose.mssql.yml down
+docker-compose -f docker-compose-infrastructure.mssql.yml up -d
+docker-compose -f docker-compose-infrastructure.mssql.yml down
 ```
 
 3) WebAPI + MYSQL
 ```bash
-docker-compose -f docker-compose.mysql.yml up -d
-docker-compose -f docker-compose.mysql.yml down
+docker-compose -f docker-compose-infrastructure.mysql.yml up -d
+docker-compose -f docker-compose-infrastructure.mysql.yml down
 ```
 
 Your API should be available at `https://localhost:5100/swagger` and `http://localhost:5010/swagger`

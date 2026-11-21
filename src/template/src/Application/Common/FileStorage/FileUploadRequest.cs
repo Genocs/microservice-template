@@ -1,3 +1,5 @@
+using Genocs.Core.Validations;
+
 namespace Genocs.Microservice.Template.Application.Common.FileStorage;
 
 public class FileUploadRequest

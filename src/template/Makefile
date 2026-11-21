@@ -9,15 +9,15 @@ publish:
 publish-to-hub:
 	dotnet publish --os linux --arch x64 -c Release -p:ContainerRegistry=docker.io -p:ContainerRepository=genocs/dotnet-webapi --self-contained
 tp: # terraform plan
-	cd terraform/environments/staging && terraform plan
+	cd infrastructure/terraform/environments/staging && terraform plan
 ta: # terraform apply
-	cd terraform/environments/staging && terraform apply
+	cd infrastructure/terraform/environments/staging && terraform apply
 td: # terraform destroy
-	cd terraform/environments/staging && terraform destroy
+	cd infrastructure/terraform/environments/staging && terraform destroy
 dcu: # docker-compose up : webapi + postgresql
-	cd infrastructure/ && docker-compose -f docker-compose.postgresql.yml up -d
+	cd infrastructure/containers && docker-compose -f docker-compose-infrastructure.postgresql.yml up -d
 dcd: # docker-compose down : webapi + postgresql
-	cd infrastructure/ && docker-compose -f docker-compose.postgresql.yml down
+	cd infrastructure/containers && docker-compose -f docker-compose-infrastructure.postgresql.yml down
 fds: # force rededeploy aws ecs service
 	aws ecs update-service --force-new-deployment --service dotnet-webapi --cluster genocs
 gw: # git docker workflow to push docker image to the repository based on the main branch

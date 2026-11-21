@@ -1,9 +1,10 @@
-using Genocs.Microservice.Template.Application.Identity.Users.Password;
 using System.Security.Claims;
+using Genocs.Common.Dependency;
+using Genocs.Microservice.Template.Application.Identity.Users.Password;
 
 namespace Genocs.Microservice.Template.Application.Identity.Users;
 
-public interface IUserService : ITransientService
+public interface IUserService : ITransientDependency
 {
     Task<PaginationResponse<UserDetailsDto>> SearchAsync(UserListFilter filter, CancellationToken cancellationToken);
 

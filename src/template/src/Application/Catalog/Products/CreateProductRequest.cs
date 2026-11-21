@@ -1,5 +1,4 @@
 using Genocs.Core.Domain.Events;
-using Genocs.Core.Domain.Repositories;
 
 namespace Genocs.Microservice.Template.Application.Catalog.Products;
 
@@ -17,8 +16,8 @@ public class CreateProductRequestHandler : IRequestHandler<CreateProductRequest,
     private readonly IRepository<Product> _repository;
     private readonly IFileStorageService _file;
 
-    public CreateProductRequestHandler(IRepository<Product> repository, IFileStorageService file) =>
-        (_repository, _file) = (repository, file);
+    public CreateProductRequestHandler(IRepository<Product> repository, IFileStorageService file)
+        => (_repository, _file) = (repository, file);
 
     public async Task<DefaultIdType> Handle(CreateProductRequest request, CancellationToken cancellationToken)
     {

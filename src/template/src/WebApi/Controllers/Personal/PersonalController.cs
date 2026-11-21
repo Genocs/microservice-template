@@ -62,6 +62,6 @@ public class PersonalController : VersionNeutralApiController
     [OpenApiOperation("Get audit logs of currently logged in user.", "")]
     public Task<List<AuditDto>> GetLogsAsync()
     {
-        return Mediator.Send(new GetMyAuditLogsRequest());
+        return Mediator.Send(new GetApplicationAuditLogsRequest());
     }
 }

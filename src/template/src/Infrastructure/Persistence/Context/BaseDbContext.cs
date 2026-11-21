@@ -146,7 +146,7 @@ public abstract class BaseDbContext(
                         break;
 
                     case EntityState.Modified:
-                        if (property.IsModified && entry.Entity is ISoftDelete && property.OriginalValue == null && property.CurrentValue != null)
+                        if (property.IsModified && entry.Entity is ISoftDelete && (entry.Entity as ISoftDelete).DeletedOn != null)
                         {
                             trailEntry.ChangedColumns.Add(propertyName);
                             trailEntry.TrailType = TrailType.Delete;

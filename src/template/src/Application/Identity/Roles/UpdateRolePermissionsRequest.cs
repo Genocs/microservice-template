@@ -1,3 +1,5 @@
+using Genocs.Core.Validations;
+
 namespace Genocs.Microservice.Template.Application.Identity.Roles;
 
 public class UpdateRolePermissionsRequest

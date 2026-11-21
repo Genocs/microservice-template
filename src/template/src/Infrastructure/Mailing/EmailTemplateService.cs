@@ -10,7 +10,7 @@ public class EmailTemplateService : IEmailTemplateService
     {
         string template = GetTemplate(templateName);
 
-        IRazorEngine razorEngine = new RazorEngine();
+        RazorEngine razorEngine = new RazorEngine();
         var modifiedTemplate = razorEngine.Compile(template);
 
         return modifiedTemplate.Run(mailTemplateModel);

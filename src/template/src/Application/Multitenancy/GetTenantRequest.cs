@@ -1,4 +1,6 @@
-﻿namespace Genocs.Microservice.Template.Application.Multitenancy;
+﻿using Genocs.Core.Validations;
+
+namespace Genocs.Microservice.Template.Application.Multitenancy;
 
 public class GetTenantRequest : IRequest<TenantDto>
 {

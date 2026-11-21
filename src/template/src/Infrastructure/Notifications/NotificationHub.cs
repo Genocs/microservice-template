@@ -1,5 +1,5 @@
 ﻿using Finbuckle.MultiTenant.Abstractions;
-using Genocs.Common.Interfaces;
+using Genocs.Common.Dependency;
 using Genocs.Microservice.Template.Application.Common.Exceptions;
 using Genocs.Microservice.Template.Infrastructure.Multitenancy;
 using Microsoft.AspNetCore.Authorization;
@@ -9,7 +9,7 @@ using Microsoft.Extensions.Logging;
 namespace Genocs.Microservice.Template.Infrastructure.Notifications;
 
 [Authorize]
-public class NotificationHub : Hub, ITransientService
+public class NotificationHub : Hub, ITransientDependency
 {
     private readonly ITenantInfo? _currentTenant;
     private readonly ILogger<NotificationHub> _logger;

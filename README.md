@@ -18,7 +18,7 @@
 [license-url]: https://github.com/Genocs/microservice-template/blob/main/LICENSE
 [build-shield]: https://github.com/Genocs/microservice-template/actions/workflows/build-and-test.yml/badge.svg?branch=main
 [build-url]: https://github.com/Genocs/microservice-template/actions/workflows/build-and-test.yml
-[package-shield]: https://img.shields.io/badge/nuget-v.3.1.1-blue?&label=latest&logo=nuget
+[package-shield]: https://img.shields.io/badge/nuget-v.5.0.0-blue?&label=latest&logo=nuget
 [package-url]: https://github.com/Genocs/microservice-template/actions/workflows/build-and-test.yml
 [downloads-shield]: https://img.shields.io/nuget/dt/Genocs.Microservice.Template.svg?color=2da44e&label=downloads&logo=nuget
 [downloads-url]: https://www.nuget.org/packages/Genocs.Microservice.Template
@@ -27,7 +27,7 @@
 [forks-shield]: https://img.shields.io/github/forks/Genocs/microservice-template?style=flat-square
 [forks-url]: https://github.com/Genocs/microservice-template/network/members
 [stars-shield]: https://img.shields.io/github/stars/Genocs/microservice-template.svg?style=flat-square
-[stars-url]: https://img.shields.io/github/stars/Genocs/microservice-template?style=flat-square
+[stars-url]: https://github.com/Genocs/microservice-template/stargazers
 [issues-shield]: https://img.shields.io/github/issues/Genocs/microservice-template?style=flat-square
 [issues-url]: https://github.com/Genocs/microservice-template/issues
 [discord-shield]: https://img.shields.io/discord/1106846706512953385?color=%237289da&label=Discord&logo=discord&logoColor=%237289da&style=flat-square
@@ -42,23 +42,23 @@
 [twitterx-url]: https://twitter.com/genocs
 
 <!-- PROJECT LOGO -->
-<p align="center">
+<div align="center">
   <a href="https://github.com/Genocs/microservice-template">
     <img src="https://raw.githubusercontent.com/Genocs/microservice-template/main/assets/genocs-library-logo.png" alt=".NET Microservice Template">
   </a>
-  <h3 align="center">.NET Microservice Template</h3>
-  <p align="center">
-    Open-source .NET 10 template for setting up microservice solutions with Clean Architecture, multi-tenancy, and production-ready infrastructure.
-    <br />
-    <a href="https://genocs-blog.netlify.app/microservice-template/general/getting-started/"><strong>Read the Documentation »</strong></a>
-    <br />
-    <br />
-    <a href="https://github.com/Genocs/microservice-template/issues">Report Bug</a>
-    ·
-    <a href="https://github.com/Genocs/microservice-template/issues">Request Feature</a>
-    .
-    <a href="https://github.com/Genocs/microservice-template/issues">Request Documentation</a>
-  </p>
+</div>
+<h3 align="center">.NET Microservice Template</h3>
+<p align="center">
+  Open-source .NET 10 template for setting up microservice solutions with Clean Architecture, multi-tenancy, and production-ready infrastructure.
+  <br />
+  <a href="https://genocs-blog.netlify.app/microservice-template/general/getting-started/"><strong>Read the Documentation »</strong></a>
+  <br />
+  <br />
+  <a href="https://github.com/Genocs/microservice-template/issues">Report Bug</a>
+  ·
+  <a href="https://github.com/Genocs/microservice-template/issues">Request Feature</a>
+  ·
+  <a href="https://github.com/Genocs/microservice-template/issues">Request Documentation</a>
 </p>
 
 # Genocs .NET Web API Microservice Template
@@ -107,47 +107,32 @@ The Genocs .NET Web API Microservice Template is a starting point for your next 
 
 ### 🏗️ Folder structure
 
-The template generates a solution with the following structure:
+The template lets you choose a database provider. The supported database providers are:
+
+- PostgreSQL
+- SQL Server
+- MySQL
+- Oracle
+- SQLite
+
+Based on the selected database provider, the template scaffolds the corresponding migration project and configures the solution accordingly, generating a solution with the following structure:
 
 ```plaintext
 root
   ├── src/
-  |   ├── Application/             # CQRS commands, queries, validations, business workflows
-  |   ├── Contracts/               # Shared DTOs, integration events, notifications, permissions
-  |   ├── Domain/                  # Entities, aggregates, domain events, value objects
-  |   ├── Infrastructure/          # EF Core persistence, caching, jobs, external integrations
-  |   ├── Migrators.MSSQL/         # SQL Server migrations and tooling
-  |   ├── Migrators.MySQL/         # MySQL migrations and tooling
-  |   ├── Migrators.Oracle/        # Oracle migrations and tooling
-  |   ├── Migrators.PostgreSQL/    # PostgreSQL migrations and tooling
-  |   ├── Migrators.SqLite/        # SQLite migrations and tooling
-  |   └── WebApi/                  # Host application, configuration, controllers, SignalR hub
+  |   ├── Application/                    # CQRS commands, queries, validations, business workflows
+  |   ├── Contracts/                      # Shared DTOs, integration events, notifications, permissions
+  |   ├── Domain/                         # Entities, aggregates, domain events, value objects
+  |   ├── Infrastructure/                 # EF Core persistence, caching, jobs, external integrations
+  |   ├── Migrators.<DATABASE_PROVIDER>/  # Database migrations and tooling
+  |   └── WebApi/                         # Host application, configuration, controllers, SignalR hub
   ├── tests/
-      └── Infrastructure.Tests/    # Automated tests for persistence, validation, caching
-
+      └── Infrastructure.Tests/           # Automated tests for persistence, validation, caching
 ```
 
-### Features
-
-- :white_check_mark: Built on [.NET 10](https://dotnet.microsoft.com/en-us/) with Clean Architecture layering (Domain, Application, Infrastructure, WebApi).
-- :white_check_mark: Domain-driven design with CQRS (MediatR), Mapster mappings, FluentValidation, and specification support.
-- :white_check_mark: Multi-tenancy powered by [Finbuckle](https://www.finbuckle.com/) with tenant management APIs, shared/per-tenant databases, and subscription upgrades.
-- :white_check_mark: Database providers for PostgreSQL, SQL Server, MySQL, Oracle, and SQLite via Entity Framework Core 9.
-- :white_check_mark: Optimized read path with integrated [Dapper](https://www.learndapper.com/) repository alongside EF Core.
-- :white_check_mark: Background job processing through Hangfire with dashboard support and multi-provider storage.
-- :white_check_mark: Observability with Serilog (console, file, Seq, Elasticsearch, AWS), structured logging, and auditing pipeline.
-- :white_check_mark: Distributed caching abstractions with StackExchange Redis and per-tenant cache segregation.
-- :white_check_mark: Authentication via JWT bearer tokens and Azure AD, plus fine-grained permission-based authorization.
-- :white_check_mark: Localization using OrchardCore PO files, configurable cultures, and UI-ready resource catalogs.
-- :white_check_mark: OpenAPI/NSwag integration for client generation, versioned APIs, and security schemas.
-- :white_check_mark: Excel export (ClosedXML), file storage abstractions, Razor-based email templates, and MailKit delivery.
-- :white_check_mark: Real-time notifications with SignalR and Redis backplane support.
-- :white_check_mark: Tooling for real-world deployments: Makefile automation, Docker Compose samples, Terraform modules, and Postman/Thunder Client collections.
-- :white_check_mark: Code analysis and StyleCop configuration, plus infrastructure-focused automated tests.
-- :white_check_mark: Comprehensive documentation hosted on [Genocs Netlify](https://genocs-blog.netlify.app) and an active community.
-
 ### .NET template documentation
-For more information about .NET templating, see:
+For more information about .NET templates, see:
+
 - [.NET custom templates](https://learn.microsoft.com/dotnet/core/tools/custom-templates)
 - [dotnet/templating](https://github.com/dotnet/templating)
 
@@ -169,7 +154,7 @@ Choose one of the following installation options:
 dotnet new install Genocs.Microservice.Template
 
 # Or install a specific version
-dotnet new install Genocs.Microservice.Template::3.1.1
+dotnet new install Genocs.Microservice.Template::5.0.0
 
 # View all available options
 dotnet new gnx-microservice --help
@@ -180,10 +165,7 @@ dotnet new gnx-microservice --name <CompanyName.ProjectName.ServiceName>
 
 ### Build the template locally
 
-Make sure NuGet is installed on your machine. Download the latest version from [nuget.org](https://www.nuget.org/downloads), then:
-- Download the latest NuGet executable.
-- Add `nuget.exe` to your `PATH` environment variable.
-- Run the following commands:
+Follow these steps to build the template locally and install it for testing:
 
 ```bash
 # To clone the repository
@@ -191,10 +173,10 @@ git clone https://github.com/Genocs/microservice-template
 cd microservice-template
 
 # To pack and build the template
-dotnet pack ./src/Package.Template.csproj -p:PackageVersion=3.1.1 --configuration Release --output ./out
+dotnet pack ./src/Package.Template.csproj -p:PackageVersion=5.0.0 --configuration Release --output ./out
 
 # To install the template
-dotnet new install ./out/Genocs.Microservice.Template.3.1.1.nupkg
+dotnet new install ./out/Genocs.Microservice.Template.5.0.0.nupkg
 
 # To get the list of available templates
 dotnet new gnx-microservice --help
@@ -203,7 +185,7 @@ dotnet new gnx-microservice --help
 dotnet new uninstall Genocs.Microservice.Template
 
 # Example of creating a new project with full functionality
-dotnet new gnx-microservice --name <CompanyName.ProjectName.ServiceName> -gc full
+dotnet new gnx-microservice --name <CompanyName.ProjectName.ServiceName> -gc full -da mssql
 ```
 
 ### Miscellaneous
@@ -218,15 +200,15 @@ dotnet new -u
 dotnet new list
 ```
 
-### Forking the Repository
+### Forking the repository
 
 Use this approach if you want to keep your source code synchronized with upstream changes. To start from this repository, choose whether to fork, clone, or download it.
 
 - Make a fork of this repository in your GitHub account.
 - Create your new `microservice-template` personal project by cloning the forked repository on your personal GitHub.
-- Setup an upstream remote on your personal project pointing to your forked repository using command
+- Set up an upstream remote in your fork that points to the original repository:
     ```bash
-    git remote add upstream https://github.com/{githubuseraccount}/microservice-template
+    git remote add upstream https://github.com/Genocs/microservice-template.git
     git remote set-url --push upstream DISABLE
     ```
 
@@ -249,7 +231,7 @@ Supported infrastructure components:
 - Oracle
 - SQLite
 
-The default database provider is SQL Server. Change `DatabaseSettings__DBProvider` in `docker-compose.yml` to use another supported provider.
+By default, the solution uses Microsoft SQL Server. Make sure a SQL Server instance is available in your development environment.
 
 ---
 ## Genocs CLI
@@ -293,8 +275,6 @@ dotnet tool update genocs.cli --global
 genocs update
 ```
 
-### Run the template
-
 ---
 ## Makefile
 
@@ -306,18 +286,18 @@ To build the solution:
 make build
 ```
 
-By default, the solution uses PostgreSQL. Make sure a PostgreSQL instance is running on your machine. Update the credentials in `src/WebApi/Configurations/database.json` and `src/WebApi/Configurations/hangfire.json`, if necessary, and then start the API server.
+By default, the solution uses Microsoft SQL Server. Make sure a SQL Server instance is running on your machine. Update the credentials in `src/WebApi/Configurations/database.json` and `src/WebApi/Configurations/hangfire.json`, if necessary, and then start the API server.
 
 ```bash
 make start
 ```
 
-The application connects to the configured PostgreSQL database, creates the required tables, and seeds initial data.
+The application connects to the configured database, creates the required tables, and seeds the initial data.
 
 You can test the API with one of these options:
 
-1. Swagger at `localhost:5001/swagger`
-2. Postman collections are available `./postman`
+1. Swagger at `https://localhost:5001/swagger`
+2. Postman collections are available in `./postman`
 3. Thunder Client for VS Code. Install the [Thunder Client](https://www.thunderclient.com/) extension for VS Code.
 
 The default credentials are:
@@ -331,7 +311,7 @@ The default credentials are:
 
 Open Postman, Thunder Client, or Swagger.
 
-In Identity, select `get-token`.
+In the **Identity** folder, select **Get Token**.
 
 This is a **POST** request with the credentials shown above. Pass the tenant ID in the `tenant` header. The default tenant ID is `root`.
 
@@ -393,11 +373,11 @@ make dcu
 make dcd
 ```
 
-Examples are also available for MySQL and SQL Server. You can find the Compose files in `./infrastructure`. See [infrastructure/docker/README.md](./infrastructure/docker/README.md) for details.
+Examples are also available for MySQL and SQL Server. You can find the Compose files in `./infrastructure/containers`. See [infrastructure/docker/README.md](./infrastructure/docker/README.md) for details.
 
 ## Cloud Deployment with Terraform and AWS ECS
 
-AWS cloud deployment is supported with Terraform. The Terraform files are available in the `./terraform` folder.
+AWS cloud deployment is supported with Terraform. The Terraform files are available in the `./infrastructure/terraform` folder.
 
 ### Prerequisites
 
@@ -405,12 +385,14 @@ AWS cloud deployment is supported with Terraform. The Terraform files are availa
 - Install and configure an AWS CLI profile so Terraform can provision resources. See [AWS credentials management](https://www.youtube.com/watch?v=oY0-1mj4oCo&ab_channel=MukeshMurugan).
 
 The Terraform folder contains two subfolders:
+
 - backend
 - environments/staging
 
-The `backend` folder is used for Terraform state management and locking. Complete a one-time setup by navigating to the folder and running:
+The `backend` folder is used for Terraform state management and locking. Complete a one-time setup by navigating to the `backend` folder and running:
 
 ```bash
+cd infrastructure/terraform/backend
 terraform init
 terraform apply -auto-approve
 ```
@@ -420,6 +402,7 @@ This creates the required S3 buckets and DynamoDB table.
 In the `environments/staging` folder, run:
 
 ```bash
+cd ../environments/staging
 terraform init
 ```
 

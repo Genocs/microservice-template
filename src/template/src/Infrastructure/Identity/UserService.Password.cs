@@ -48,13 +48,13 @@ internal partial class UserService
             : throw new InternalServerException(_t["An Error has occurred!"]);
     }
 
-    public async Task ChangePasswordAsync(ChangePasswordRequest model, string userId)
+    public async Task ChangePasswordAsync(ChangePasswordRequest request, string userId)
     {
         var user = await _userManager.FindByIdAsync(userId);
 
         _ = user ?? throw new NotFoundException(_t["User Not Found."]);
 
-        var result = await _userManager.ChangePasswordAsync(user, model.Password, model.NewPassword);
+        var result = await _userManager.ChangePasswordAsync(user, request.Password, request.NewPassword);
 
         if (!result.Succeeded)
         {

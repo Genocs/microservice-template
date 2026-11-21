@@ -1,5 +1,5 @@
+using Genocs.Common.Persistence;
 using Genocs.Common.Persistence.Initialization;
-using Genocs.Microservice.Template.Application.Common.Persistence;
 using Genocs.Microservice.Template.Domain.Catalog;
 using Genocs.Microservice.Template.Infrastructure.Common;
 using Genocs.Microservice.Template.Infrastructure.Persistence.ConnectionString;

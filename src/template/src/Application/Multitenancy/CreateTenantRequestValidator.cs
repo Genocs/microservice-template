@@ -1,3 +1,6 @@
+using Genocs.Common.Persistence;
+using Genocs.Core.Validations;
+
 namespace Genocs.Microservice.Template.Application.Multitenancy;
 
 public class CreateTenantRequestValidator : CustomValidator<CreateTenantRequest>

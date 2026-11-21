@@ -1,5 +1,5 @@
 ﻿using Genocs.Common.Interfaces;
-using Genocs.Microservice.Template.Application.Common.Persistence;
+using Genocs.Common.Persistence;
 using Genocs.Microservice.Template.Infrastructure.Caching;
 using Genocs.Microservice.Template.Infrastructure.Common.Services;
 using Genocs.Microservice.Template.Infrastructure.Localization;

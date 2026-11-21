@@ -1,4 +1,4 @@
-using Genocs.Core.Domain.Repositories;
+using Genocs.Core.Validations;
 
 namespace Genocs.Microservice.Template.Application.Catalog.Products;
 

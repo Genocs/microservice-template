@@ -1,6 +1,8 @@
+using Genocs.Common.Dependency;
+
 namespace Genocs.Microservice.Template.Application.Identity.Tokens;
 
-public interface ITokenService : ITransientService
+public interface ITokenService : ITransientDependency
 {
     Task<TokenResponse> GetTokenAsync(TokenRequest request, string ipAddress, CancellationToken cancellationToken);
 

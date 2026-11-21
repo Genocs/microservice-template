@@ -1,6 +1,4 @@
-﻿using Genocs.Core.Domain.Repositories;
-
-namespace Genocs.Microservice.Template.Application.Catalog.Brands;
+﻿namespace Genocs.Microservice.Template.Application.Catalog.Brands;
 
 public class GetBrandRequest : IRequest<BrandDto>
 {
@@ -11,8 +9,8 @@ public class GetBrandRequest : IRequest<BrandDto>
 
 public class BrandByIdSpec : Specification<Brand, BrandDto>, ISingleResultSpecification<Brand, BrandDto>
 {
-    public BrandByIdSpec(DefaultIdType id) =>
-        Query.Where(p => p.Id == id);
+    public BrandByIdSpec(DefaultIdType id)
+        => Query.Where(p => p.Id == id);
 }
 
 public class GetBrandRequestHandler : IRequestHandler<GetBrandRequest, BrandDto>

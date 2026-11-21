@@ -1,4 +1,4 @@
-﻿using Genocs.Microservice.Template.Application.Common.Persistence;
+﻿using Genocs.Common.Persistence;
 using Genocs.Microservice.Template.Infrastructure.Common;
 #if MSSQL
 using Microsoft.Data.SqlClient;

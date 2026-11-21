@@ -1,5 +1,3 @@
-using Genocs.Core.Domain.Repositories;
-
 namespace Genocs.Microservice.Template.Application.Catalog.Brands;
 
 public class SearchBrandsRequest : PaginationFilter, IRequest<PaginationResponse<BrandDto>>;
@@ -15,7 +13,8 @@ public class SearchBrandsRequestHandler : IRequestHandler<SearchBrandsRequest, P
 {
     private readonly IReadRepository<Brand> _repository;
 
-    public SearchBrandsRequestHandler(IReadRepository<Brand> repository) => _repository = repository;
+    public SearchBrandsRequestHandler(IReadRepository<Brand> repository)
+        => _repository = repository;
 
     public async Task<PaginationResponse<BrandDto>> Handle(SearchBrandsRequest request, CancellationToken cancellationToken)
     {

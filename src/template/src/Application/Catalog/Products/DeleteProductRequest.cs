@@ -1,5 +1,4 @@
 ﻿using Genocs.Core.Domain.Events;
-using Genocs.Core.Domain.Repositories;
 
 namespace Genocs.Microservice.Template.Application.Catalog.Products;
 
@@ -7,7 +6,8 @@ public class DeleteProductRequest : IRequest<DefaultIdType>
 {
     public DefaultIdType Id { get; set; }
 
-    public DeleteProductRequest(DefaultIdType id) => Id = id;
+    public DeleteProductRequest(DefaultIdType id)
+        => Id = id;
 }
 
 public class DeleteProductRequestHandler : IRequestHandler<DeleteProductRequest, DefaultIdType>

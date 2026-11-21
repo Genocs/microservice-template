@@ -1,6 +1,8 @@
-﻿namespace Genocs.Microservice.Template.Application.Common.Caching;
+﻿using Genocs.Common.Dependency;
 
-public interface ICacheKeyService : IScopedService
+namespace Genocs.Microservice.Template.Application.Common.Caching;
+
+public interface ICacheKeyService : IScopedDependency
 {
     public string GetCacheKey(string name, object id, bool includeTenantId = true);
 }

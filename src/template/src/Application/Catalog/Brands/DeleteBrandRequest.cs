@@ -1,5 +1,4 @@
-﻿using Genocs.Core.Domain.Repositories;
-using Genocs.Microservice.Template.Application.Catalog.Products;
+﻿using Genocs.Microservice.Template.Application.Catalog.Products;
 
 namespace Genocs.Microservice.Template.Application.Catalog.Brands;
 
@@ -17,8 +16,8 @@ public class DeleteBrandRequestHandler : IRequestHandler<DeleteBrandRequest, Def
     private readonly IReadRepository<Product> _productRepo;
     private readonly IStringLocalizer _t;
 
-    public DeleteBrandRequestHandler(IRepositoryWithEvents<Brand> brandRepo, IReadRepository<Product> productRepo, IStringLocalizer<DeleteBrandRequestHandler> localizer) =>
-        (_brandRepo, _productRepo, _t) = (brandRepo, productRepo, localizer);
+    public DeleteBrandRequestHandler(IRepositoryWithEvents<Brand> brandRepo, IReadRepository<Product> productRepo, IStringLocalizer<DeleteBrandRequestHandler> localizer)
+        => (_brandRepo, _productRepo, _t) = (brandRepo, productRepo, localizer);
 
     public async Task<DefaultIdType> Handle(DeleteBrandRequest request, CancellationToken cancellationToken)
     {

@@ -1,4 +1,4 @@
-using Genocs.Core.Domain.Repositories;
+using Genocs.Core.Validations;
 
 namespace Genocs.Microservice.Template.Application.Catalog.Brands;
 
@@ -23,7 +23,8 @@ public class CreateBrandRequestHandler : IRequestHandler<CreateBrandRequest, Def
     // Add Domain Events automatically by using IRepositoryWithEvents
     private readonly IRepositoryWithEvents<Brand> _repository;
 
-    public CreateBrandRequestHandler(IRepositoryWithEvents<Brand> repository) => _repository = repository;
+    public CreateBrandRequestHandler(IRepositoryWithEvents<Brand> repository)
+        => _repository = repository;
 
     public async Task<DefaultIdType> Handle(CreateBrandRequest request, CancellationToken cancellationToken)
     {

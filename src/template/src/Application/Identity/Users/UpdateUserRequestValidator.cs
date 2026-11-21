@@ -1,3 +1,5 @@
+using Genocs.Core.Validations;
+
 namespace Genocs.Microservice.Template.Application.Identity.Users;
 
 public class UpdateUserRequestValidator : CustomValidator<UpdateUserRequest>

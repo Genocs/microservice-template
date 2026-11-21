@@ -1,6 +1,7 @@
 namespace Genocs.Microservice.Template.Domain.Catalog;
 
-public class Brand(string name, string? description) : AuditableEntity
+public class Brand(string name, string? description)
+    : AuditableEntity
 {
     public string Name { get; private set; } = name;
     public string? Description { get; private set; } = description;

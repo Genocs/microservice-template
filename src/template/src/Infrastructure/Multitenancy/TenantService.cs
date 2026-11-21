@@ -1,6 +1,6 @@
 ﻿using Finbuckle.MultiTenant.Abstractions;
+using Genocs.Common.Persistence;
 using Genocs.Microservice.Template.Application.Common.Exceptions;
-using Genocs.Microservice.Template.Application.Common.Persistence;
 using Genocs.Microservice.Template.Application.Multitenancy;
 using Genocs.Microservice.Template.Infrastructure.Persistence;
 using Genocs.Microservice.Template.Infrastructure.Persistence.Initialization;
@@ -25,21 +25,13 @@ internal class TenantService : ITenantService
                         IStringLocalizer<TenantService> localizer,
                         IOptions<DatabaseSettings> dbSettings)
     {
-        if (dbSettings is null)
-        {
-            throw new ArgumentNullException(nameof(dbSettings));
-        }
+        ArgumentNullException.ThrowIfNull(dbSettings);
 
         _tenantStore = tenantStore ?? throw new ArgumentNullException(nameof(tenantStore));
         _csSecurer = csSecurer ?? throw new ArgumentNullException(nameof(csSecurer));
         _dbInitializer = dbInitializer ?? throw new ArgumentNullException(nameof(dbInitializer));
         _t = localizer ?? throw new ArgumentNullException(nameof(localizer));
-        _dbSettings = dbSettings.Value;
-
-        if (_dbSettings is null)
-        {
-            throw new ArgumentNullException(nameof(_dbSettings));
-        }
+        _dbSettings = dbSettings.Value ?? throw new ArgumentNullException(nameof(_dbSettings));
     }
 
     public async Task<List<TenantDto>> GetAllAsync()
