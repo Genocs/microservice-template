@@ -14,6 +14,7 @@ public class UpdateRolePermissionsRequestValidator : CustomValidator<UpdateRoleP
     {
         RuleFor(r => r.RoleId)
             .NotEmpty();
+
         RuleFor(r => r.Permissions)
             .NotNull();
     }

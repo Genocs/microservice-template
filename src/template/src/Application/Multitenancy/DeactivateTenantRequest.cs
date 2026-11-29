@@ -2,11 +2,9 @@ using Genocs.Core.Validations;
 
 namespace Genocs.Microservice.Template.Application.Multitenancy;
 
-public class DeactivateTenantRequest : IRequest<string>
+public class DeactivateTenantRequest(string tenantId) : IRequest<string>
 {
-    public string TenantId { get; set; } = default!;
-
-    public DeactivateTenantRequest(string tenantId) => TenantId = tenantId;
+    public string TenantId { get; set; } = tenantId;
 }
 
 public class DeactivateTenantRequestValidator : CustomValidator<DeactivateTenantRequest>
@@ -16,11 +14,9 @@ public class DeactivateTenantRequestValidator : CustomValidator<DeactivateTenant
             .NotEmpty();
 }
 
-public class DeactivateTenantRequestHandler : IRequestHandler<DeactivateTenantRequest, string>
+public class DeactivateTenantRequestHandler(ITenantService tenantService) : IRequestHandler<DeactivateTenantRequest, string>
 {
-    private readonly ITenantService _tenantService;
-
-    public DeactivateTenantRequestHandler(ITenantService tenantService) => _tenantService = tenantService;
+    private readonly ITenantService _tenantService = tenantService;
 
     public Task<string> Handle(DeactivateTenantRequest request, CancellationToken cancellationToken) =>
         _tenantService.DeactivateAsync(request.TenantId);

@@ -5,7 +5,7 @@
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <!-- Keep package type as 'Template' to show the package as a template package on nuget.org and make your template available in dotnet new search.-->
-    <PackageType>Template</PackageType>    
+    <PackageType>Template</PackageType>
     <PackageId>Genocs.Microservice.Template</PackageId>
     <PackageVersion>5.0.0</PackageVersion>
     <Title>Genocs - Microservice Template</Title>
@@ -19,7 +19,8 @@
     <RepositoryType>git</RepositoryType>
     <Copyright>Copyright (c) 2026 Genocs Services</Copyright>
     <IncludeContentInPack>true</IncludeContentInPack>
-    <PackageReleaseNotes>    </PackageReleaseNotes>
+    <PackageReleaseNotes>
+    </PackageReleaseNotes>
     <Language>en-US</Language>
     <IncludeBuildOutput>false</IncludeBuildOutput>
     <IncludeSymbols>false</IncludeSymbols>

@@ -1,0 +1,28 @@
+# Use with Docker Compose to run the application and test the endpoints.
+@url = http://localhost:5500
+
+# Use with Visual Studio to run the application and test the endpoints.
+# @url = http://localhost:5000
+
+@tenant = <<your tenant>>
+
+
+### Login and get a token
+POST {{url}}/api/tokens HTTP/1.1
+Content-Type: application/json
+tenant: {{tenant}}
+
+{
+  "email": "<<your email>>",
+  "password": "<<your password>>"
+}
+
+### Get a new token using the refresh token
+POST {{url}}/api/tokens/refresh HTTP/1.1
+Content-Type: application/json
+tenant: {{tenant}}
+
+{
+  "token": "<<your jwt token>>",
+  "refreshToken": "<<your refresh token>>"
+}

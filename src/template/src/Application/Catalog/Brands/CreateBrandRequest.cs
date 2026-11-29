@@ -14,7 +14,7 @@ public class CreateBrandRequestValidator : CustomValidator<CreateBrandRequest>
         RuleFor(p => p.Name)
             .NotEmpty()
             .MaximumLength(75)
-            .MustAsync(async (name, ct) => await repository.FirstOrDefaultAsync(new BrandByNameSpec(name), ct) == null)
+            .MustAsync(async (name, cancellationToken) => await repository.FirstOrDefaultAsync(new BrandByNameSpec(name), cancellationToken) == null)
                 .WithMessage((_, name) => T["Brand {0} already Exists.", name]);
 }
 

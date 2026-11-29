@@ -30,15 +30,8 @@
     <File Path="Directory.Build.targets" />
     <File Path="dotnet.ruleset" />
     <File Path="global.json" />
-    <!--#if (MSSQL)-->
-    <File Path="infrastructure/docker-compose.mssql.yml" />
-    <!--#endif-->
-    <!--#if (MySQL)-->
-    <File Path="infrastructure/docker-compose.mysql.yml" />
     <!--#endif-->
     <File Path="infrastructure/docker-compose.override.yml" />
-    <!--#if (PostgreSQL)-->
-    <File Path="infrastructure/docker-compose.postgresql.yml" />
     <!--#endif-->
     <File Path="stylecop.json" />
   </Folder>

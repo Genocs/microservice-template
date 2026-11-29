@@ -1,25 +1,80 @@
 {
   "logger": {
-    "enabled": true,
-    "level": "Information",
+    "level": "debug",
     "minimumLevelOverrides": {
       "Microsoft": "Warning",
       "Microsoft.EntityFrameworkCore": "Error",
       "Hangfire": "Warning",
       "Microsoft.Hosting.Lifetime": "Information"
     },
+    "applicationName": "genocs.microservice.template-service",
+    "excludePaths": [
+      "/",
+      "/healthz",
+      "/alive",
+      "/metrics",
+      "/tokens"
+    ],
+    "excludeProperties": [
+      "api_key",
+      "access_key",
+      "ApiKey",
+      "ApiSecret",
+      "ClientId",
+      "ClientSecret",
+      "ConnectionString",
+      "Password",
+      "Email",
+      "Login",
+      "Secret",
+      "Token"
+    ],
     "console": {
       "enabled": true,
-      "enableStructured": false
+      "enableTracing": true
     },
     "file": {
       "enabled": true,
-      "path": "Logs/logs.json",
-      "interval": "Day"
+      "path": "logs/logs.txt",
+      "interval": "day"
     },
-    "elk": {
+    "seq": {
       "enabled": false,
-      "url": ""
+      "url": "http://localhost:5341",
+      "token": "secret"
     }
+  },
+  "telemetry": {
+    "enabled": true,
+    "exporter": {
+      "enabled": false,
+      "otlpEndpoint": "http://localhost:4317",
+      "protocol": "Grpc",
+      "processorType": "Batch",
+      "maxQueueSize": 2048,
+      "scheduledDelayMilliseconds": 5000,
+      "exporterTimeoutMilliseconds": 30000,
+      "maxExportBatchSize": 512
+    },
+    "console": {
+      "enabled": false,
+      "enableStructured": false,
+      "enableTracing": false,
+      "enableMetrics": false
+    },
+    "azure": {
+      "enabled": false,
+      "enableTracing": false,
+      "enableMetrics": false,
+      "connectionString": "<<your_app_insights_connection_string_here>>"
+    },
+    "prometheus": {
+      "enabled": true,
+      "endpoint": "/metrics"
+    },
+    "enableWildcardActivitySources": false,
+    "activitySources": [
+      "*"
+    ]
   }
 }

@@ -360,7 +360,7 @@ public static class SpecificationBuilderExtensions
 
                     return new KeyValuePair<string, OrderTypeEnum>(field, orderBy);
                 }));
-    }
+}
 
 // Enum for order types
 public enum OrderTypeEnum

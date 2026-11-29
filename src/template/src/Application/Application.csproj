@@ -14,7 +14,7 @@
     </ItemGroup>
 
     <ItemGroup Label="Genocs library">
-        <PackageReference Include="Genocs.Persistence.EFCore" Version="9.2.0-beta02" />
+        <PackageReference Include="Genocs.Persistence.EFCore" Version="9.2.0-beta03" />
     </ItemGroup>
 
     <ItemGroup>

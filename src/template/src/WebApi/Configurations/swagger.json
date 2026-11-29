@@ -1,0 +1,14 @@
+{
+  "swaggerSettings": {
+    "enable": true,
+    "title": ".NET 10 Microservice - Clean Architecture",
+    "version": "2.0.0",
+    "description": "Clean Architecture Template for .NET 10 WebApi built with Multitenancy Support.",
+    "contactName": "Giovanni Emanuele Nocco",
+    "contactEmail": "info@genocs.com",
+    "contactUrl": "https://www.linkedin.com/in/giovanni-emanuele-nocco-b31a5169/",
+    "license": true,
+    "licenseName": "MIT License",
+    "licenseUrl": "https://github.com/Genocs/microservice-template/blob/main/LICENSE"
+  }
+}

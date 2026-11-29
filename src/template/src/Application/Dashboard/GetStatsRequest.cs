@@ -35,6 +35,7 @@ public class GetStatsRequestHandler : IRequestHandler<GetStatsRequest, StatsDto>
         int selectedYear = DateTime.UtcNow.Year;
         double[] productsFigure = new double[13];
         double[] brandsFigure = new double[13];
+
         for (int i = 1; i <= 12; i++)
         {
             int month = i;
