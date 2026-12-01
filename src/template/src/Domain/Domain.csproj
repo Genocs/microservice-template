@@ -8,6 +8,7 @@
     </PropertyGroup>
 
     <ItemGroup Label="Genocs library">
+        <PackageReference Include="Ardalis.Specification" Version="10.0.0" />
         <PackageReference Include="Genocs.Core" Version="9.2.0-beta02" />
     </ItemGroup>
 
