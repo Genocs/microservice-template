@@ -8,7 +8,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="Ardalis.Specification" Version="9.3.1" />
+        <PackageReference Include="Ardalis.Specification" Version="10.0.0" />
         <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.2.0" />
         <PackageReference Include="Mapster" Version="10.0.14" />
         <PackageReference Include="MediatR" Version="14.3.0" />
@@ -17,6 +17,7 @@
     </ItemGroup>
 
     <ItemGroup Label="Genocs library">
+        <PackageReference Include="Ardalis.Specification.EntityFrameworkCore" Version="10.0.0" />
         <PackageReference Include="Genocs.Persistence.EFCore" Version="9.2.0-beta02" />
     </ItemGroup>
 
