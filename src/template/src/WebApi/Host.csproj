@@ -12,6 +12,7 @@
 
     <ItemGroup Label="Genocs library">
         <PackageReference Include="Genocs.Logging" Version="9.2.0-beta03" />
+        <PackageReference Include="Genocs.Telemetry" Version="9.2.0-beta03" />
     </ItemGroup>
 
     <ItemGroup>
@@ -21,7 +22,7 @@
             <PrivateAssets>all</PrivateAssets>
         </PackageReference>
 
-        <!-- These packages are needed to resolve the issue related to Include="RazorEngineCore" Version="2024.4.1" -->
+        <!-- This package is needed to resolve the issue related to Include="RazorEngineCore" Version="2024.4.1" -->
         <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.12.0" />
     </ItemGroup>
 

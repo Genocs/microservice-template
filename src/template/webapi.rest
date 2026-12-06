@@ -2,7 +2,7 @@
 @url = http://localhost:5500
 
 # Use with Visual Studio to run the application and test the endpoints.
-# @url = http://localhost:5000
+# @url = http://localhost:5100
 
 @tenant = <<your tenant>>
 

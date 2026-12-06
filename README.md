@@ -154,7 +154,7 @@ Choose one of the following installation options:
 dotnet new install Genocs.Microservice.Template
 
 # Or install a specific version
-dotnet new install Genocs.Microservice.Template::5.0.0
+dotnet new install Genocs.Microservice.Template@5.0.0
 
 # View all available options
 dotnet new gnx-microservice --help
@@ -296,7 +296,7 @@ The application connects to the configured database, creates the required tables
 
 You can test the API with one of these options:
 
-1. Swagger at `https://localhost:5001/swagger`
+1. Swagger at `https://localhost:5100/swagger`
 2. Postman collections are available in `./postman`
 3. Thunder Client for VS Code. Install the [Thunder Client](https://www.thunderclient.com/) extension for VS Code.
 
@@ -319,7 +319,7 @@ Here is a sample cURL command for obtaining the tokens:
 
 ```curl
 curl -X POST \
-  'https://localhost:5001/api/tokens' \
+  'https://localhost:5100/api/tokens' \
   --header 'Accept: */*' \
   --header 'tenant: root' \
   --header 'Accept-Language: en-US' \

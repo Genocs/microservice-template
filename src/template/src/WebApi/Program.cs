@@ -1,5 +1,6 @@
 using Genocs.Core.Builders;
 using Genocs.Logging;
+using Genocs.Telemetry;
 using Genocs.Microservice.Template.Application;
 using Genocs.Microservice.Template.Infrastructure;
 using Genocs.Microservice.Template.WebApi.Configurations;
@@ -17,6 +18,7 @@ try
 
     IGenocsBuilder genocsBuilder = builder
             .AddGenocs()
+            .AddTelemetry()
             .AddCorrelationContextLogging();
 
     builder.Host.UseLogging();

@@ -22,7 +22,7 @@
     "params": [],
     "body": {
       "type": "json",
-      "raw": "{\n  \"email\": \"admin@root.com\",\n  \"password\": \"<YOUR_ROOT_PASSWORD>\"\n}",
+      "raw": "{\n  \"email\": \"admin@root.com\",\n  \"password\": \"<<YOUR_ROOT_PASSWORD>>\"\n}",
       "form": []
     },
     "auth": {
@@ -62,7 +62,7 @@
     "params": [],
     "body": {
       "type": "json",
-      "raw": "{\n  \"firstName\": \"John\",\n  \"lastName\": \"Smith\",\n  \"email\": \"john@root.com\",\n  \"userName\": \"john.smith\",\n  \"password\": \"<YOUR_ROOT_PASSWORD>\",\n  \"confirmPassword\": \"<YOUR_ROOT_PASSWORD>\",\n  \"phoneNumber\": \"99999\"\n}",
+      "raw": "{\n  \"firstName\": \"John\",\n  \"lastName\": \"Smith\",\n  \"email\": \"john@root.com\",\n  \"userName\": \"john.smith\",\n  \"password\": \"<<YOUR_ROOT_PASSWORD>>\",\n  \"confirmPassword\": \"<<YOUR_ROOT_PASSWORD>>\",\n  \"phoneNumber\": \"99999\"\n}",
       "form": []
     },
     "tests": []
@@ -202,7 +202,7 @@
     ],
     "body": {
       "type": "json",
-      "raw": "{\r\n    \"email\":\"admin@root.com\",\r\n    \"password\":\"someNewPasswordHere\",\r\n    \"token\": \"CfDJ8PIF9j3oEv9OhQoxaFuWSdqg0nCRves79yhS9E5ZA3evRM2mQKaz48ozNoN3pXFouPrbwxoKC+TmgFJFUceu91PkOd3XpWf+y7ebG2hb7FDfKQCPrpv57h+K8K6OFwQWKabz/M9VaMk6Kn38/ECBXIcdG3gOY8sOlJOcFbO59D6x2j99qg2z6ZAzGPpJKDz/iiZJqMFEn4lIc0IFia97yYyzPLp/qS/IauUeMvhcoKfuvibqm7ODNH9n7Z2PvhrAJw==\"\r\n}"
+      "raw": "{\r\n    \"email\":\"admin@root.com\",\r\n    \"password\":\"<<YOUR_ROOT_PASSWORD>>\",\r\n    \"token\": \"<<RESET_PASSWORD_TOKEN>>\"\r\n}"
     }
   },
   {
@@ -228,7 +228,7 @@
     "params": [],
     "body": {
       "type": "json",
-      "raw": "{\n    \"token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6ImExNDZkNTY4LTRmZmYtNDhmZS1iNTc2LWIxYTM2ZjBlMjIzMiIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImFkbWluQHJvb3QuY29tIiwiZnVsbE5hbWUiOiJyb290IEFkbWluIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZSI6InJvb3QiLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9zdXJuYW1lIjoiQWRtaW4iLCJpcEFkZHJlc3MiOiIwLjAuMC4xIiwidGVuYW50Ijoicm9vdCIsImltYWdlX3VybCI6IkZpbGVzL0ltYWdlcy9BcHBsaWNhdGlvblVzZXIvYTE0NmQ1Njg0ZmZmNDhmZWI1NzZiMWEzNmYwZTIyMzJlYzE3MWI4MGY0MzI0NzIzOThkNDVjYTFjZGQ0YTAwZi5wbmciLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9tb2JpbGVwaG9uZSI6IjUwNjQ2ODU5MiIsImV4cCI6MTY0NDYwMjE4NH0.a-y0WrNLQ6bnafZn91sUm_oIsHT8GD4R9w7Id2afxME\",\n    \"refreshToken\": \"vF34oRJ5LgK15qPT/Xf4DPQuSJxu5UP1pN/8hV6bSQE=\"\n}",
+      "raw": "{\n    \"token\": \"<<ACCESS_TOKEN>>\",\n    \"refreshToken\": \"<<REFRESH_TOKEN>>\"\n}",
       "form": []
     },
     "auth": {
@@ -431,7 +431,7 @@
     "headers": [],
     "body": {
       "type": "json",
-      "raw": "{\r\n    \"id\": \"623e0000-3f5a-3c7c-3452-08d99c27f668\",\r\n    \"name\":\"Mukesh\",\r\n    \"description\":\"Murugan\"\r\n}"
+      "raw": "{\r\n    \"id\": \"623e0000-3f5a-3c7c-3452-08d99c27f668\",\r\n    \"name\":\"Giovanni\",\r\n    \"description\":\"Giovanni's Brand\"\r\n}"
     }
   },
   {

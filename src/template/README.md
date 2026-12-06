@@ -132,10 +132,10 @@ Genocs Microservice .NET WebAPI Template includes 3 Docker-Compose Files!
 1) WebAPI + MSSQL (default)
 ```bash
 # Build with docker compose
-docker compose -f ./docker-compose.mssql.yml -f ./docker-compose.override.yml --env-file ./local.env --project-name genocs-app build
+docker compose -f ./docker-compose.mssql.yml -f ./docker-compose.override.yml --env-file ./.env --project-name genocs-app build
 
 # Run with docker compose
-docker compose -f ./docker-compose.mssql.yml -f ./docker-compose.override.yml --env-file ./local.env --project-name genocs-app up -d
+docker compose -f ./docker-compose.mssql.yml -f ./docker-compose.override.yml --env-file ./.env --project-name genocs-app up -d
 
 # Stop and remove containers
 docker-compose -f docker-compose.mssql.yml down
@@ -147,10 +147,10 @@ docker builder prune
 2) WebAPI + PostgreSQL 
 ```bash
 # Build with docker compose
-docker compose -f ./docker-compose.postgresql.yml -f ./docker-compose.override.yml --env-file ./local.env --project-name genocs-app build
+docker compose -f ./docker-compose.postgresql.yml -f ./docker-compose.override.yml --env-file ./.env --project-name genocs-app build
 
 # Run with docker compose
-docker compose -f ./docker-compose.postgresql.yml -f ./docker-compose.override.yml --env-file ./local.env --project-name genocs-app up -d
+docker compose -f ./docker-compose.postgresql.yml -f ./docker-compose.override.yml --env-file ./.env --project-name genocs-app up -d
 
 # Stop and remove containers
 docker-compose -f docker-compose.postgresql.yml down
@@ -163,10 +163,10 @@ docker builder prune
 3) WebAPI + MYSQL
 ```bash
 # Build with docker compose
-docker compose -f ./docker-compose.mysql.yml -f ./docker-compose.override.yml --env-file ./local.env --project-name genocs-app build
+docker compose -f ./docker-compose.mysql.yml -f ./docker-compose.override.yml --env-file ./.env --project-name genocs-app build
 
 # Run with docker compose
-docker compose -f ./docker-compose.mysql.yml -f ./docker-compose.override.yml --env-file ./local.env --project-name genocs-app up -d
+docker compose -f ./docker-compose.mysql.yml -f ./docker-compose.override.yml --env-file ./.env --project-name genocs-app up -d
 
 # Stop and remove containers
 docker-compose -f docker-compose.mysql.yml down
@@ -175,7 +175,7 @@ docker-compose -f docker-compose.mysql.yml down
 docker builder prune
 ```
 
-Your API should be available at [`http://localhost:5100/swagger`](https://localhost:5100/swagger) and [`https://localhost:5101/swagger`](http://localhost:5010/swagger)
+Your API should be available at [`http://localhost:5100/swagger`](http://localhost:5100/swagger) and [`https://localhost:5101/swagger`](https://localhost:5101/swagger)
 
 ## Specifications
 

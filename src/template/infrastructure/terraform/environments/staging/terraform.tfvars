@@ -5,7 +5,7 @@ aws_region_b = "ap-south-1b"
 
 // Default Project Tags
 environment  = "staging"
-owner        = "Mukesh Murugan"
+owner        = "Giovanni Emanuele Nocco"
 project_name = "genocs-microservice-webapi"
 
 // RDS PostgreSQL Configuration

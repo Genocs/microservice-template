@@ -25,7 +25,7 @@ services:
       - hangfireSettings__storage__storageProvider=${DB_PROVIDER}
 
     ports:
-      - 5500:8080
+      - 5100:8080
     networks:
       - genocs
     # network_mode: bridge

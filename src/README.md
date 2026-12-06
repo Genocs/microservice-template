@@ -178,7 +178,7 @@ The application connects to the configured PostgreSQL database, creates the requ
 
 You can test the API with one of these options:
 
-1. Swagger at `localhost:5001/swagger`
+1. Swagger at `localhost:5100/swagger`
 2. Postman collections are available `./postman`
 3. Thunder Client for VS Code. Install the [Thunder Client](https://www.thunderclient.com/) extension for VS Code.
 
@@ -201,7 +201,7 @@ Here is a sample cURL command for obtaining the tokens:
 
 ```curl
 curl -X POST \
-  'https://localhost:5001/api/tokens' \
+  'https://localhost:5100/api/tokens' \
   --header 'Accept: */*' \
   --header 'tenant: root' \
   --header 'Accept-Language: en-US' \
